@@ -1,0 +1,185 @@
+/* --- CONFIGURAÇÕES BASE --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    color: #333;
+    background-color: #fdf7e8;
+}
+
+/* --- CABEÇALHO --- */
+header {
+    background-color: #440115;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    max-width: 300px !important;
+    width: auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d35400;
+}
+
+/* --- SOBRE NÓS --- */
+.seccao-sobre {
+    padding: 80px 20px;
+    /* Usamos um fundo ligeiramente cinza para separar visualmente do catálogo branco */
+    background-color: #fdf7e8; 
+}
+
+.sobre-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap; /* Faz com que adapte bem a ecrãs de telemóvel */
+}
+
+.sobre-texto {
+    flex: 1;
+    min-width: 300px;
+}
+
+.sobre-texto h2 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.sobre-imagem {
+    flex: 1;
+    min-width: 300px;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Sombra elegante na foto */
+}
+
+/* --- SECÇÕES GERAIS E CATÁLOGO --- */
+.seccao {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.seccao h2 {
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+/* --- CATÁLOGO --- */
+.seccao-catalogo {
+    padding: 80px 20px;
+    background-color: #fdf7e8;
+}
+
+.cabecalho-seccao {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.cabecalho-seccao h2 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.grelha-moveis {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto; /* Centra a grelha no ecrã */
+}
+
+/* O design de cada cartão de móvel */
+.cartao-movel {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden; /* Garante que a imagem não sai das bordas arredondadas */
+    width: 320px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease; /* Prepara a animação */
+}
+
+/* Efeito quando o rato passa por cima do móvel */
+.cartao-movel:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.cartao-movel img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Corta a imagem perfeitamente sem a distorcer */
+}
+
+.info-movel {
+    padding: 20px;
+}
+
+.info-movel h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.info-movel p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.ver-mais-container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* --- RODAPÉ --- */
+footer {
+    background-color: #440115;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer p {
+    margin: 10px 0;
+}
