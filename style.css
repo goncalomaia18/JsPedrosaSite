@@ -167,9 +167,78 @@ nav a:hover {
     line-height: 1.5;
 }
 
+/* --- BOTÃO VER CATÁLOGO COMPLETO --- */
 .ver-mais-container {
     text-align: center;
-    margin-top: 50px;
+    margin-top: 60px;
+}
+
+.botao-secundario {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 35px;
+    background-color: transparent;
+    color: #2c3e50; /* A cor azul escura que estamos a usar no tema */
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 2px solid #2c3e50; /* Uma borda elegante */
+    border-radius: 50px; /* Bordas totalmente redondas tipo 'pílula' */
+    transition: all 0.3s ease;
+}
+
+/* O efeito da seta */
+.botao-secundario span {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* O efeito quando passamos o rato */
+.botao-secundario:hover {
+    background-color: #2c3e50;
+    color: #ffffff;
+    box-shadow: 0 5px 15px rgba(44, 62, 80, 0.3);
+}
+
+/* A seta dá um pequeno salto para a direita quando passamos o rato */
+.botao-secundario:hover span {
+    transform: translateX(5px);
+}
+
+/*Catálogo.html*/
+/* --- FILTROS DO CATÁLOGO --- */
+.filtros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.btn-filtro {
+    padding: 10px 25px;
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-filtro:hover, 
+.btn-filtro.ativo {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* Classe vital: é isto que o JavaScript vai usar para fazer os móveis desaparecerem */
+.oculto {
+    display: none !important;
 }
 
 /* --- RODAPÉ --- */

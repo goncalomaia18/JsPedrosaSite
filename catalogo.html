@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Completo | Móveis Elegância</title>
+    <!-- Usamos exatamente o mesmo ficheiro CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO SIMPLIFICADO -->
+    <header>
+        <div class="logo">
+            <img src="imagens/logojspedrosavermelho.png" alt="Logótipo">
+        </div>
+        <nav>
+            <ul>
+                <!-- Link para voltar à página principal -->
+                <li><a href="index.html">← Voltar ao Início</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+            <!-- CATÁLOGO COMPLETO -->
+        <section class="seccao-catalogo">
+            <div class="cabecalho-seccao">
+                <h2>Todos os Produtos</h2>
+                <p>Explore toda a nossa coleção e encontre a peça perfeita para a sua casa.</p>
+            </div>
+
+            <!-- BOTÕES DE FILTRO -->
+            <div class="filtros">
+                <button class="btn-filtro ativo" onclick="filtrar('todos', event)">Todos</button>
+                <button class="btn-filtro" onclick="filtrar('sofas', event)">Sofás</button>
+                <button class="btn-filtro" onclick="filtrar('mesas', event)">Mesas</button>
+                <button class="btn-filtro" onclick="filtrar('tv', event)">Bases de TV</button>
+            </div>
+
+            <!-- GRELHA DE MÓVEIS -->
+            <div class="grelha-moveis">
+                
+                <!-- Repare no 'data-categoria="sofas"' -->
+                <div class="cartao-movel" data-categoria="sofas">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500" alt="Sofá Verde">
+                    <div class="info-movel">
+                        <h3>Sofá Esmeralda</h3>
+                        <p>Sofá de 3 lugares em veludo confortável e resistente.</p>
+                    </div>
+                </div>
+
+                <!-- Repare no 'data-categoria="mesas"' -->
+                <div class="cartao-movel" data-categoria="mesas">
+                    <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=500" alt="Cadeira e Mesa">
+                    <div class="info-movel">
+                        <h3>Cadeira Nórdica</h3>
+                        <p>Design minimalista em madeira de carvalho maciço.</p>
+                    </div>
+                </div>
+
+                <!-- Repare no 'data-categoria="tv"' -->
+                <div class="cartao-movel" data-categoria="tv">
+                    <img src="https://images.unsplash.com/photo-1532372320572-cda25653a26d?w=500" alt="Móvel de TV">
+                    <div class="info-movel">
+                        <h3>Móvel TV Vintage</h3>
+                        <p>Acabamento rústico com bastante espaço de arrumação.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    <!-- RODAPÉ RECICLADO -->
+    <footer>
+        <p>Rua da Mobília, nº 123, 1000-000 Cidade</p>
+        <p>Telefone: +351 912 345 678 | Email: geral@moveiselegancia.pt</p>
+        <p>&copy; 2026 Móveis Elegância. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+<script>
+    // Função que filtra os produtos
+    function filtrar(categoria, evento) {
+        
+        // 1. Mudar a cor do botão ativo
+        const botoes = document.querySelectorAll('.btn-filtro');
+        botoes.forEach(botao => botao.classList.remove('ativo')); // Tira a cor de todos
+        evento.target.classList.add('ativo'); // Pinta o botão que foi clicado
+
+        // 2. Esconder ou mostrar os móveis
+        const moveis = document.querySelectorAll('.cartao-movel');
+        
+        moveis.forEach(movel => {
+            // Se a categoria for 'todos' ou se a etiqueta do móvel for igual à categoria clicada
+            if (categoria === 'todos' || movel.getAttribute('data-categoria') === categoria) {
+                movel.classList.remove('oculto'); // Mostra
+            } else {
+                movel.classList.add('oculto'); // Esconde
+            }
+        });
+    }
+</script>
+</html>
