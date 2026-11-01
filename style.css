@@ -39,7 +39,7 @@ nav ul {
 
 nav a {
     text-decoration: none;
-    color: #555;
+    color: #fdf7e8;
     font-weight: bold;
 }
 
@@ -241,14 +241,59 @@ nav a:hover {
     display: none !important;
 }
 
-/* --- RODAPÉ --- */
-footer {
-    background-color: #440115;
-    color: white;
-    text-align: center;
-    padding: 40px 20px;
+/* --- CONTACTOS --- */
+.seccao-contactos {
+    padding: 80px 20px;
+    background-color: #ffffff;
 }
 
-footer p {
-    margin: 10px 0;
+.contactos-conteudo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap; /* Adapta-se ao telemóvel */
+}
+
+.contactos-info, .contactos-mapa {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contactos-info h3 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.contactos-info p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Design do botão do WhatsApp */
+.botao-whatsapp {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #25D366; 
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.botao-whatsapp:hover {
+    background-color: #128C7E;
+}
+
+/* Arredondar os cantos do mapa */
+.contactos-mapa iframe {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
