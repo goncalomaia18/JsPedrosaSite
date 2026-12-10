@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Loja, Serviços & Sobre Nós | JSPedrosa Mobiliário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="imagens/logojspedrosavermelho.png" alt="JSPedrosa Mobiliário"></a>
+        </div>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <nav id="menu-principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li>
+                    <a href="index.html#planta">Divisões ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="quartos.html">Quartos</a></li>
+                        <li><a href="salas.html">Salas (Estar e Jantar)</a></li>
+                        <li><a href="halls.html">Halls de Entrada</a></li>
+                        <li><a href="escritorio.html">Escritório</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="decoracao.html">Decoração & Têxteis ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="decoracao.html#cortinas">Cortinas</a></li>
+                        <li><a href="decoracao.html#tapetes">Tapetes</a></li>
+                        <li><a href="decoracao.html#ripados">Ripados e Revestimentos</a></li>
+                        <li><a href="decoracao.html#iluminacao">Iluminação e Acessórios</a></li>
+                    </ul>
+                </li>
+                <li><a href="jspedrosa.html" class="destaque-marca">JSPEDROSA</a></li>
+                <li><a href="loja-servicos.html">A Loja & Serviços</a></li>
+                <li><a href="contactos.html">Contactos e Visita</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner-divisao">
+        <h1>A Loja & Os Nossos Serviços</h1>
+        <p>Um espaço de exposição em Guilhabreu onde pode sentir os materiais, explorar catálogos de tecidos e planear toda a sua casa connosco.</p>
+    </section>
+
+    <!-- A LOJA E ZONA DE TECIDOS -->
+    <section class="seccao-conteudo">
+        <div class="cabecalho-seccao">
+            <h2>O Nosso Espaço de Exposição</h2>
+            <p>Ambientes reais montados ao pormenor e uma zona técnica dedicada à escolha de amostras de madeiras, lacados, tecidos e cortinados.</p>
+        </div>
+
+        <div class="galeria-ambientes" style="margin: 30px 0;">
+            <div class="foto-ambiente">
+                <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=800" alt="Showroom JSPedrosa">
+            </div>
+            <div class="foto-ambiente">
+                <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800" alt="Zona de exposição de salas">
+            </div>
+            <div class="foto-ambiente">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800" alt="Amostras de tecidos e catálogos">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="seccao-conteudo">
+        <div class="cabecalho-seccao">
+            <h2>Os Nossos Serviços</h2>
+            <p>Acompanhamento completo desde a primeira ideia até à montagem final em sua casa.</p>
+        </div>
+
+        <div class="grelha-servicos">
+            <div class="cartao-servico">
+                <h3>Projeto e Aconselhamento</h3>
+                <p>Estudamos a planta ou as medidas do seu espaço para propor a melhor disposição, escala e harmonia cromática.</p>
+            </div>
+            <div class="cartao-servico">
+                <h3>Móveis por Medida</h3>
+                <p>Adaptamos dimensões, interiores e acabamentos para que cada peça encaixe na perfeição na arquitetura da sua casa.</p>
+            </div>
+            <div class="cartao-servico">
+                <h3>Escolha de Tecidos e Têxteis</h3>
+                <p>Acesso a dezenas de catálogos de tecidos antimanchas, veludos, linhos para cortinados e tapetes personalizados.</p>
+            </div>
+            <div class="cartao-servico">
+                <h3>Entrega e Montagem</h3>
+                <p>Equipa própria especializada que assegura o transporte cuidadoso e a montagem rigorosa de todo o mobiliário e cortinados.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE NÓS (EMPRESA FAMILIAR) -->
+    <section id="sobre" class="bloco-historia">
+        <div class="historia-grid">
+            <div class="historia-texto">
+                <h2>Sobre Nós</h2>
+                <p>A JSPedrosa Mobiliário é uma empresa familiar com raízes sólidas na paixão pelo mobiliário e pela arte de bem receber. Ao longo dos anos, crescemos lado a lado com os nossos clientes, ajudando a mobilar e decorar casas completas com soluções duradouras.</p>
+                <p>Acreditamos no contacto direto e transparente: quando nos visita em Guilhabreu, fala diretamente com quem conhece os materiais, os processos de fabrico e as melhores soluções para o seu dia a dia.</p>
+                <div class="valores-lista">
+                    <span class="valor-badge">Qualidade</span>
+                    <span class="valor-badge">Fiabilidade</span>
+                    <span class="valor-badge">Proximidade</span>
+                </div>
+            </div>
+            <div class="historia-img">
+                <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800" alt="Equipa e loja JSPedrosa">
+            </div>
+        </div>
+    </section>
+
+    <div class="contactos-flutuantes">
+        <a href="tel:+351913590953" class="btn-float float-telefone" title="Ligar Agora">📞</a>
+        <a href="https://wa.me/351913590953" target="_blank" class="btn-float float-whatsapp" title="Falar no WhatsApp">💬</a>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>JSPedrosa Mobiliário</h4>
+                <p>Soluções completas de mobiliário, decoração e projetos por medida. Qualidade, fiabilidade e proximidade.</p>
+                <div class="redes-sociais">
+                    <a href="https://instagram.com" target="_blank">Instagram</a>
+                    <a href="https://facebook.com" target="_blank">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Visite-nos</h4>
+                <p><strong>Morada:</strong> R. Sra. do Amparo 500,<br>4485-266 Guilhabreu</p>
+                <p><strong>Horário:</strong> Terça a Domingo<br>10h00 às 19h00</p>
+                <p><strong>Telefone:</strong> <a href="tel:+351913590953" style="display:inline;">+351 913 590 953</a></p>
+            </div>
+            <div class="footer-col footer-mapa">
+                <h4>Localização</h4>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2997.649064125743!2d-8.633876224260431!3d41.29474160173725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd245d3a10d3078b%3A0x3db5d5e4d4765c1b!2sJSPedrosa%20Mobili%C3%A1rio!5e0!3m2!1spt-PT!2spt!4v1793576552702!5m2!1spt-PT!2spt" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 JSPedrosa Mobiliário. Todos os direitos reservados.</span>
+            <a href="privacidade.html">Política de Privacidade e Cookies</a>
+        </div>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner">
+        <p>Utilizamos cookies para melhorar a sua experiência de navegação e analisar o tráfego do site. Consulte a nossa <a href="privacidade.html">Política de Privacidade</a>.</p>
+        <button class="btn-cookie" onclick="aceitarCookies()">Aceitar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

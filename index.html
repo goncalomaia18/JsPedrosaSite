@@ -3,111 +3,163 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSPedrosa Mobiliário | Casa Completa e Design por Medida</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- CABEÇALHO / MENU -->
+    <!-- CABEÇALHO -->
     <header>
         <div class="logo">
-            <img src="imagens/logojspedrosavermelho.png" alt="Logótipo">
+            <a href="index.html">
+                <img src="imagens/logojspedrosavermelho.png" alt="JSPedrosa Mobiliário">
+            </a>
         </div>
-        <nav>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <nav id="menu-principal">
             <ul>
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#sobre">Sobre Nós</a></li>
-                <li><a href="#catalogo">Catálogo</a></li>
-                <li><a href="#contactos">Contactos</a></li>
+                <li><a href="index.html">Início</a></li>
+                <li>
+                    <a href="#planta">Divisões ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="quartos.html">Quartos</a></li>
+                        <li><a href="salas.html">Salas (Estar e Jantar)</a></li>
+                        <li><a href="halls.html">Halls de Entrada</a></li>
+                        <li><a href="escritorio.html">Escritório</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="decoracao.html">Decoração & Têxteis ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="decoracao.html#cortinas">Cortinas</a></li>
+                        <li><a href="decoracao.html#tapetes">Tapetes</a></li>
+                        <li><a href="decoracao.html#ripados">Ripados e Revestimentos</a></li>
+                        <li><a href="decoracao.html#iluminacao">Iluminação e Acessórios</a></li>
+                    </ul>
+                </li>
+                <li><a href="jspedrosa.html" class="destaque-marca">JSPEDROSA</a></li>
+                <li><a href="loja-servicos.html">A Loja & Serviços</a></li>
+                <li><a href="contactos.html">Contactos e Visita</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- SECÇÃO SOBRE NÓS -->
-    <section id="sobre" class="seccao-sobre">
-        <div class="sobre-conteudo">
-            <div class="sobre-texto">
-                <h2>A Nossa História</h2>
-                <p>Há mais de 20 anos que a nossa loja se dedica a transformar casas em verdadeiros lares. Fundada com muita paixão pelo design e pelo conforto, a nossa família orgulha-se de oferecer peças de excelente qualidade, escolhidas a dedo para si.</p>
-                <p>Acreditamos num atendimento personalizado e honesto. Quando nos visita, queremos que se sinta em casa desde o primeiro minuto.</p>
-            </div>
-            <div class="sobre-imagem">
-                <!-- Imagem de exemplo da loja -->
-                <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=600" alt="Interior da nossa loja">
+    <!-- INÍCIO (HERO) -->
+    <section class="hero">
+        <div class="hero-conteudo">
+            <span class="hero-subtitulo">Mobiliário • Decoração • Por Medida</span>
+            <h1>O conceito de casa completa, pensado ao detalhe para si</h1>
+            <p>Do mobiliário principal aos cortinados, tapetes e iluminação. Criamos ambientes harmoniosos em Guilhabreu com acompanhamento personalizado.</p>
+            <div class="botoes-hero">
+                <a href="#planta" class="btn-dourado">Explorar Divisões</a>
+                <a href="contactos.html" class="btn-outline">Marcar Visita à Loja</a>
             </div>
         </div>
     </section>
 
-   <!-- SECÇÃO DO CATÁLOGO -->
-    <section id="catalogo" class="seccao-catalogo">
+    <!-- PLANTA INTERATIVA -->
+    <section id="planta" class="seccao-planta">
         <div class="cabecalho-seccao">
-            <h2>O Nosso Catálogo</h2>
-            <p>Descubra as nossas peças de destaque para esta temporada.</p>
+            <h2>Explore a Casa por Divisão</h2>
+            <p>Clique numa divisão da planta para descobrir os nossos ambientes reais e soluções de decoração.</p>
         </div>
 
-        <div class="grelha-moveis">
-            <!-- Móvel 1 -->
-            <div class="cartao-movel">
-                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500" alt="Sofá Verde">
-                <div class="info-movel">
-                    <h3>Sofá Esmeralda</h3>
-                    <p>Sofá de 3 lugares em veludo confortável e resistente.</p>
-                </div>
-            </div>
+        <div class="planta-container">
+            <svg viewBox="0 0 800 420" class="planta-svg">
+                <!-- Sala de Estar e Jantar -->
+                <g onclick="window.location.href='salas.html'">
+                    <rect x="20" y="20" width="440" height="230" class="divisao-planta" />
+                    <text x="240" y="135" text-anchor="middle" class="texto-planta">SALAS (ESTAR E JANTAR)</text>
+                </g>
 
-            <!-- Móvel 2 -->
-            <div class="cartao-movel">
-                <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=500" alt="Cadeira de Madeira">
-                <div class="info-movel">
-                    <h3>Cadeira Nórdica</h3>
-                    <p>Design minimalista em madeira de carvalho maciço.</p>
-                </div>
-            </div>
+                <!-- Quartos -->
+                <g onclick="window.location.href='quartos.html'">
+                    <rect x="460" y="20" width="320" height="230" class="divisao-planta" />
+                    <text x="620" y="135" text-anchor="middle" class="texto-planta">QUARTOS</text>
+                </g>
 
-            <!-- Móvel 3 -->
-            <div class="cartao-movel">
-                <img src="https://images.unsplash.com/photo-1532372320572-cda25653a26d?w=500" alt="Móvel de TV">
-                <div class="info-movel">
-                    <h3>Móvel TV Vintage</h3>
-                    <p>Acabamento rústico com bastante espaço de arrumação.</p>
-                </div>
-            </div>
+                <!-- Hall de Entrada -->
+                <g onclick="window.location.href='halls.html'">
+                    <rect x="20" y="250" width="240" height="150" class="divisao-planta" />
+                    <text x="140" y="330" text-anchor="middle" class="texto-planta">HALL DE ENTRADA</text>
+                </g>
+
+                <!-- Escritório -->
+                <g onclick="window.location.href='escritorio.html'">
+                    <rect x="260" y="250" width="240" height="150" class="divisao-planta" />
+                    <text x="380" y="330" text-anchor="middle" class="texto-planta">ESCRITÓRIO</text>
+                </g>
+
+                <!-- Decoração e Têxteis -->
+                <g onclick="window.location.href='decoracao.html'">
+                    <rect x="500" y="250" width="280" height="150" class="divisao-planta" />
+                    <text x="640" y="320" text-anchor="middle" class="texto-planta">DECORAÇÃO</text>
+                    <text x="640" y="342" text-anchor="middle" class="texto-planta" style="font-size: 12px;">(Cortinas, Tapetes, Ripados)</text>
+                </g>
+            </svg>
         </div>
-
-        <div class="ver-mais-container">
-            <a href="catalogo.html" class="botao-secundario">
-                Ver Catálogo Completo <span>&rarr;</span>
-            </a>
-        </div>
-        
     </section>
 
-    <!-- SECÇÃO DE CONTACTOS -->
-    <section id="contactos" class="seccao-contactos">
-        <div class="cabecalho-seccao">
-            <h2>Visite-nos</h2>
-            <p>Estamos à sua espera para o ajudar a decorar o seu espaço.</p>
-        </div>
-
-        <div class="contactos-conteudo">
-            <div class="contactos-info">
-                <h3>Fale Connosco</h3>
-                <p><strong>Morada:</strong> R. Sra. do Amparo 500, 4485-266 Guilhabreu</p>
-                <p><strong>Telefone:</strong> +351 913 590 953</p>
-                <p><strong>Email:</strong> geral@moveiselegancia.pt</p>
-                <p><strong>Horário:</strong> Terça a Domingo - 10h às 19h</p>
-
-                <!-- Botão de WhatsApp direto -->
-                <a href="https://wa.me/351912345678" target="_blank" class="botao-whatsapp">
-                    Mensagem no WhatsApp
-                </a>
+    <!-- DESTAQUE LINHA PRÓPRIA JSPEDROSA -->
+    <section class="seccao-jspedrosa">
+        <div class="jspedrosa-grid">
+            <div class="jspedrosa-texto">
+                <span class="hero-subtitulo">Linha Exclusiva</span>
+                <h2>Coleção JSPEDROSA</h2>
+                <p>Peças desenhadas com identidade própria, acabamentos nobres e total liberdade de personalização. Adaptamos dimensões, madeiras e tecidos à medida exata do seu espaço.</p>
+                <a href="jspedrosa.html" class="btn-dourado">Conhecer a Linha Própria</a>
             </div>
-
-            <div class="contactos-mapa">
-                <!-- Mapa do Google Maps -->
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2997.649064125743!2d-8.633876224260431!3d41.29474160173725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd245d3a10d3078b%3A0x3db5d5e4d4765c1b!2sJSPedrosa%20Mobili%C3%A1rio!5e0!3m2!1spt-PT!2spt!4v1793576552702!5m2!1spt-PT!2spt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <div class="jspedrosa-img">
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800" alt="Mobiliário por medida JSPedrosa">
             </div>
         </div>
     </section>
 
+    <!-- BOTÕES FLUTUANTES FIXOS (TELEMÓVEL E DESKTOP) -->
+    <div class="contactos-flutuantes">
+        <a href="tel:+351913590953" class="btn-float float-telefone" title="Ligar Agora">📞</a>
+        <a href="https://wa.me/351913590953" target="_blank" class="btn-float float-whatsapp" title="Falar no WhatsApp">💬</a>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>JSPedrosa Mobiliário</h4>
+                <p>Soluções completas de mobiliário, decoração e projetos por medida. Qualidade, fiabilidade e proximidade.</p>
+                <div class="redes-sociais">
+                    <a href="https://instagram.com" target="_blank">Instagram</a>
+                    <a href="https://facebook.com" target="_blank">Facebook</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Visite-nos</h4>
+                <p><strong>Morada:</strong> R. Sra. do Amparo 500,<br>4485-266 Guilhabreu</p>
+                <p><strong>Horário:</strong> Terça a Domingo<br>10h00 às 19h00</p>
+                <p><strong>Telefone:</strong> <a href="tel:+351913590953" style="display:inline;">+351 913 590 953</a></p>
+            </div>
+
+            <div class="footer-col footer-mapa">
+                <h4>Localização</h4>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2997.649064125743!2d-8.633876224260431!3d41.29474160173725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd245d3a10d3078b%3A0x3db5d5e4d4765c1b!2sJSPedrosa%20Mobili%C3%A1rio!5e0!3m2!1spt-PT!2spt!4v1793576552702!5m2!1spt-PT!2spt" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 JSPedrosa Mobiliário. Todos os direitos reservados.</span>
+            <a href="privacidade.html">Política de Privacidade e Cookies</a>
+        </div>
+    </footer>
+
+    <!-- AVISO DE COOKIES -->
+    <div id="cookie-banner" class="cookie-banner">
+        <p>Utilizamos cookies para melhorar a sua experiência de navegação e analisar o tráfego do site. Consulte a nossa <a href="privacidade.html">Política de Privacidade</a>.</p>
+        <button class="btn-cookie" onclick="aceitarCookies()">Aceitar</button>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

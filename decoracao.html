@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decoração & Têxteis | JSPedrosa Mobiliário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="imagens/logojspedrosavermelho.png" alt="JSPedrosa Mobiliário"></a>
+        </div>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <nav id="menu-principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li>
+                    <a href="index.html#planta">Divisões ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="quartos.html">Quartos</a></li>
+                        <li><a href="salas.html">Salas (Estar e Jantar)</a></li>
+                        <li><a href="halls.html">Halls de Entrada</a></li>
+                        <li><a href="escritorio.html">Escritório</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="decoracao.html">Decoração & Têxteis ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="decoracao.html#cortinas">Cortinas</a></li>
+                        <li><a href="decoracao.html#tapetes">Tapetes</a></li>
+                        <li><a href="decoracao.html#ripados">Ripados e Revestimentos</a></li>
+                        <li><a href="decoracao.html#iluminacao">Iluminação e Acessórios</a></li>
+                    </ul>
+                </li>
+                <li><a href="jspedrosa.html" class="destaque-marca">JSPEDROSA</a></li>
+                <li><a href="loja-servicos.html">A Loja & Serviços</a></li>
+                <li><a href="contactos.html">Contactos e Visita</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner-divisao">
+        <h1>Decoração & Têxteis</h1>
+        <p>Os detalhes que dão alma e conforto a uma casa completa. Trabalhamos com catálogos selecionados de tecidos, texturas e acabamentos.</p>
+    </section>
+
+    <!-- CORTINAS -->
+    <section id="cortinas" class="seccao-decoracao">
+        <div class="decoracao-texto">
+            <h2>Cortinas e Têxteis</h2>
+            <p>Confeção por medida com ampla variedade de linhos, veludos, blackouts e tecidos leves que filtram a luz natural com elegância.</p>
+            <p>Aconselhamos o sistema de calha ou varão mais adequado à arquitetura da sua janela e fazemos a medição e instalação completa.</p>
+        </div>
+        <div class="decoracao-galeria">
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600" alt="Cortinados em linho">
+            <img src="https://images.unsplash.com/photo-1505693314120-0d443867891c?w=600" alt="Ambiente com cortinas">
+        </div>
+    </section>
+
+    <!-- TAPETES -->
+    <section id="tapetes" class="seccao-decoracao invertida">
+        <div class="decoracao-texto">
+            <h2>Tapetes</h2>
+            <p>Tapetes que delimitam espaços, absorvem o som e trazem conforto térmico a salas de estar, zonas de refeição e quartos.</p>
+            <p>Disponíveis em medidas padrão ou totalmente personalizáveis ao centímetro, com fibras naturais, lãs e texturas de fácil manutenção.</p>
+        </div>
+        <div class="decoracao-galeria">
+            <img src="https://images.unsplash.com/photo-1600166898405-da9535204843?w=600" alt="Tapete de sala">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600" alt="Tapete texturizado">
+        </div>
+    </section>
+
+    <!-- RIPADOS E REVESTIMENTOS -->
+    <section id="ripados" class="seccao-decoracao">
+        <div class="decoracao-texto">
+            <h2>Ripados e Revestimentos de Parede</h2>
+            <p>Soluções arquitetónicas em madeira natural, lacados e painéis acústicos para destacar paredes de TV, cabeceiras de cama ou halls de entrada.</p>
+            <p>Integramos iluminação LED indireta e portas ocultas para um resultado contínuo e sofisticado.</p>
+        </div>
+        <div class="decoracao-galeria">
+            <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=600" alt="Painel ripado em madeira">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Revestimento de parede">
+        </div>
+    </section>
+
+    <!-- ILUMINAÇÃO E ACESSÓRIOS -->
+    <section id="iluminacao" class="seccao-decoracao invertida">
+        <div class="decoracao-texto">
+            <h2>Iluminação e Acessórios</h2>
+            <p>Candeeiros de suspensão, de pé e de mesa, espelhos, quadros e peças decorativas selecionadas para criar diferentes cenários de luz e ambiente.</p>
+            <a href="contactos.html" class="btn-vizinho" style="margin-top: 15px; display: inline-block;">Ver Catálogos na Loja</a>
+        </div>
+        <div class="decoracao-galeria">
+            <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=600" alt="Candeeiro de suspensão">
+            <img src="https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=600" alt="Acessórios decorativos">
+        </div>
+    </section>
+
+    <div class="contactos-flutuantes">
+        <a href="tel:+351913590953" class="btn-float float-telefone" title="Ligar Agora">📞</a>
+        <a href="https://wa.me/351913590953" target="_blank" class="btn-float float-whatsapp" title="Falar no WhatsApp">💬</a>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>JSPedrosa Mobiliário</h4>
+                <p>Soluções completas de mobiliário, decoração e projetos por medida. Qualidade, fiabilidade e proximidade.</p>
+                <div class="redes-sociais">
+                    <a href="https://instagram.com" target="_blank">Instagram</a>
+                    <a href="https://facebook.com" target="_blank">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Visite-nos</h4>
+                <p><strong>Morada:</strong> R. Sra. do Amparo 500,<br>4485-266 Guilhabreu</p>
+                <p><strong>Horário:</strong> Terça a Domingo<br>10h00 às 19h00</p>
+                <p><strong>Telefone:</strong> <a href="tel:+351913590953" style="display:inline;">+351 913 590 953</a></p>
+            </div>
+            <div class="footer-col footer-mapa">
+                <h4>Localização</h4>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2997.649064125743!2d-8.633876224260431!3d41.29474160173725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd245d3a10d3078b%3A0x3db5d5e4d4765c1b!2sJSPedrosa%20Mobili%C3%A1rio!5e0!3m2!1spt-PT!2spt!4v1793576552702!5m2!1spt-PT!2spt" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 JSPedrosa Mobiliário. Todos os direitos reservados.</span>
+            <a href="privacidade.html">Política de Privacidade e Cookies</a>
+        </div>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner">
+        <p>Utilizamos cookies para melhorar a sua experiência de navegação e analisar o tráfego do site. Consulte a nossa <a href="privacidade.html">Política de Privacidade</a>.</p>
+        <button class="btn-cookie" onclick="aceitarCookies()">Aceitar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
