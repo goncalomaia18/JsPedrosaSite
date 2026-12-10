@@ -190,69 +190,84 @@ nav ul li:hover .dropdown-menu {
     color: var(--bordo);
 }
 
-/* --- PLANTA DE CASA INTERATIVA --- */
+/* --- PLANTA ARQUITETÓNICA INTERATIVA (SVG) --- */
 .seccao-planta {
-    padding: 80px 20px;
-    text-align: center;
-    background-color: var(--creme);
-}
-
-.cabecalho-seccao {
-    max-width: 700px;
-    margin: 0 auto 50px;
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 0 5%;
     text-align: center;
 }
 
-.cabecalho-seccao h2 {
-    font-size: 36px;
-    color: var(--bordo);
-    margin-bottom: 12px;
-}
-
-.cabecalho-seccao p {
-    color: #555;
-    font-size: 17px;
-}
-
-.planta-container {
-    max-width: 850px;
-    margin: 0 auto;
-    background: #fff;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(68, 1, 21, 0.08);
+.planta-arquitetura-wrapper {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 12px 35px rgba(68, 1, 21, 0.08);
     border: 1px solid rgba(197, 157, 95, 0.4);
+    margin-top: 35px;
 }
 
 .planta-svg {
     width: 100%;
     height: auto;
-    max-height: 450px;
+    display: block;
 }
 
-.divisao-planta {
-    fill: var(--creme);
-    stroke: var(--bordo);
-    stroke-width: 2;
+.zona-divisao {
     cursor: pointer;
-    transition: all 0.3s ease;
+    text-decoration: none;
 }
 
-.divisao-planta:hover {
-    fill: var(--bordo);
-}
-
-.texto-planta {
-    fill: var(--bordo);
-    font-weight: bold;
-    font-size: 16px;
-    pointer-events: none;
+.area-interativa {
+    fill: transparent;
     transition: fill 0.3s ease;
 }
 
-.divisao-planta:hover + .texto-planta,
-g:hover .texto-planta {
-    fill: var(--dourado);
+.mobilia-vetorial rect,
+.mobilia-vetorial path,
+.mobilia-vetorial circle,
+.mobilia-vetorial line {
+    fill: #fff;
+    stroke: #8c6d46;
+    stroke-width: 1.4;
+    transition: all 0.3s ease;
+}
+
+.etiqueta-divisao {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    fill: #440115;
+    text-anchor: middle;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+/* Efeito Hover / Toque na Divisão */
+.zona-divisao:hover .area-interativa,
+.zona-divisao:focus .area-interativa {
+    fill: rgba(197, 157, 95, 0.22);
+}
+
+.zona-divisao:hover .mobilia-vetorial rect,
+.zona-divisao:hover .mobilia-vetorial path,
+.zona-divisao:hover .mobilia-vetorial circle {
+    stroke: #440115;
+    fill: #fdf7e8;
+}
+
+.zona-divisao:hover .etiqueta-divisao {
+    fill: #2b000d;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .planta-arquitetura-wrapper {
+        padding: 10px;
+    }
+    .etiqueta-divisao {
+        font-size: 15px;
+    }
 }
 
 /* --- DESTAQUE LINHA JSPEDROSA --- */
